@@ -1,0 +1,8 @@
+body{font-family:system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1.5rem;line-height:1.6;color:#17201d;background:#f6fbf8}
+h1,h2,h3{color:#196957;line-height:1.25}
+a{color:#196957}
+img{max-width:100%;height:auto;border-radius:16px}
+.app{display:flex;gap:1rem;align-items:center;margin:1rem 0}
+.app img{width:64px;height:64px}
+footer{margin-top:3rem;border-top:1px solid #cfe3da;padding-top:1rem;font-size:.9rem}
+@media(prefers-color-scheme:dark){body{color:#e2ece7;background:#101614}h1,h2,h3,a{color:#8ed6be}footer{border-color:#2c3b36}}
